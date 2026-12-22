@@ -74,12 +74,6 @@ Rebuild the aggregated summary from the tables without recomputing anything:
 python scripts/rebuild_summary.py
 ```
 
-Rebuild the manuscript .docx from the Markdown source (needs pandoc, which pypandoc
-downloads on first use):
-
-```
-python paper/build_docx.py paper1_observability
-```
 
 ## Experiment index
 
