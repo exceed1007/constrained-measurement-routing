@@ -23,7 +23,6 @@ src/                 library code
   plotting.py        figures
 scripts/
   run_experiments.py     runs the suite and writes results/tables + results/figures
-  make_tables.py         renders the result tables as markdown
   rebuild_summary.py     rebuilds results/summary.json from the CSV tables
   e4_degree_companion.py degree-ranked baseline for the E4 comparison
 data/                the 18 Internet Topology Zoo graphs used in the paper
@@ -60,12 +59,6 @@ companion run of E4 is separate:
 
 ```
 python scripts/e4_degree_companion.py
-```
-
-Render the tables as markdown:
-
-```
-python scripts/make_tables.py
 ```
 
 Rebuild the aggregated summary from the tables without recomputing anything:
