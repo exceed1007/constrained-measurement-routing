@@ -26,10 +26,6 @@ scripts/
   rebuild_summary.py     rebuilds results/summary.json from the CSV tables
   e4_degree_companion.py degree-ranked baseline for the E4 comparison
 data/                the 18 Internet Topology Zoo graphs used in the paper
-results/tables/      one CSV per experiment
-results/figures/     figures as PNG and PDF
-results/summary.json aggregated numbers used in the text
-paper/               manuscript source (Markdown + references) and figure files
 ```
 
 ## Requirements
